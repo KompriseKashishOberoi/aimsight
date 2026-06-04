@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <title>Download Rideshare Analysis Packet — aimsight.io</title>
+  <meta name="description" content="Enter your details to download the AIMSight Rideshare Analysis Packet.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo-link">
+          <img src="assets/logo-icon.png" alt="AIMSight">
+          <span class="logo-text">aimsight<span class="dot-io">.io</span></span>
+        </a>
+
+        <nav class="header-nav" aria-label="Main">
+          <a href="index.html#why-experiences">Why Experiences</a>
+          <a href="index.html#platform">How We Work</a>
+          <a href="index.html#about">Why We Exist</a>
+          <a href="index.html#use-cases">Use Cases</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="download.html" class="btn btn-outline" aria-current="page">Download Rideshare Analysis Packet</a>
+          <a href="index.html#contact" class="btn btn-primary">Request a live demo</a>
+        </div>
+
+        <div class="mobile-demo">
+          <a href="index.html#contact" class="btn btn-primary">Demo</a>
+          <button class="mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" hidden>
+        <nav class="header-nav" aria-label="Mobile">
+          <a href="index.html#why-experiences">Why Experiences</a>
+          <a href="index.html#platform">How We Work</a>
+          <a href="index.html#about">Why We Exist</a>
+          <a href="index.html#use-cases">Use Cases</a>
+        </nav>
+        <a href="download.html" class="btn btn-outline">Download Rideshare Analysis Packet</a>
+        <a href="index.html#contact" class="btn btn-primary">Request a live demo</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact download-page">
+        <div class="container-form">
+          <div class="contact-header">
+            <h1 class="font-display">Download <span class="text-primary text-glow">Rideshare Analysis Packet</span></h1>
+            <p>Enter your details below and we'll start your download immediately.</p>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="download-form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" required autocomplete="given-name" placeholder="Jane">
+                </div>
+                <div class="form-field">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" required autocomplete="family-name" placeholder="Smith">
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@company.com">
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="organization">Organization Name *</label>
+                  <input type="text" id="organization" name="organization" required autocomplete="organization" placeholder="Acme Inc.">
+                </div>
+                <div class="form-field">
+                  <label for="role">Role</label>
+                  <input type="text" id="role" name="role" autocomplete="organization-title" placeholder="Director of CX">
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Download Packet</button>
+              <p class="form-disclaimer">By submitting, you agree to receive communications from AIMSight.</p>
+            </form>
+
+            <div class="form-success" id="download-success" hidden>
+              <div class="success-icon">✓</div>
+              <h2 class="font-display">Your download is ready</h2>
+              <p>Thank you, <span id="success-name"></span>. If the file didn't start automatically, use the button below.</p>
+              <a href="assets/rideshare-analysis-packet.pdf" class="btn btn-primary btn-lg" id="manual-download" download="Rideshare-Analysis-Packet.pdf" style="margin-top:1.5rem;display:inline-flex">
+                Download again
+              </a>
+              <p style="margin-top:1.5rem">
+                <a class="download-note" href="index.html">← Back to home</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo">
+            <img src="assets/logo-icon.png" alt="AIMSight">
+            <span>aimsight<span class="dot-io">.io</span></span>
+          </a>
+          <p class="footer-tagline">Capture the Moment.<br>Decode the Meaning.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html#why-experiences">Why Experiences</a>
+          <a href="index.html#platform">How We Work</a>
+          <a href="index.html#about">Why We Exist</a>
+          <a href="index.html#use-cases">Use Cases</a>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:info@aimsight.io">Contact us →</a>
+          <address class="footer-address">
+            San Francisco, California<br>
+            AIMSIGHT.IO LLC
+          </address>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="download.js"></script>
+</body>
+</html>
